@@ -112,6 +112,3 @@ customer-shopping-behavior-analysis/
 
 **Md Sarfaraz Khan**
 B.Tech in Computer Science and Engineering | Aspiring Data Analyst
-
-- LinkedIn: [linkedin.com/in/mohd-sarfaraz-khan-0724962a6](https://linkedin.com/in/mohd-sarfaraz-khan-0724962a6)
-- GitHub: [github.com/Sarfaraz211381](https://github.com/Sarfaraz211381)
